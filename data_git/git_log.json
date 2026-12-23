@@ -1,0 +1,499 @@
+[
+  {
+    "time": "2026-12-22 14:35:57",
+    "repo": "local_repo",
+    "cmd": "git remote set-url origin https://github.com/godbewithmest-pixel/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 14:35:57",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 14:42:34",
+    "repo": "local_repo",
+    "cmd": "git remote set-url origin https://github.com/godbewithmest-pixel/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 14:42:34",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 14:45:07",
+    "repo": "local_repo",
+    "cmd": "git config user.name godbewithmest-pixel",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 14:45:07",
+    "repo": "local_repo",
+    "cmd": "git config user.email 284497871+godbewithmest-pixel@users.noreply.github.com",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 14:45:30",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 14:45:32",
+    "repo": "local_repo",
+    "cmd": "git remote set-url origin https://github.com/godbewithmest-pixel/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 14:45:32",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 14:49:07",
+    "repo": "local_repo",
+    "cmd": "git add -- main_1",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 14:49:07",
+    "repo": "local_repo",
+    "cmd": "git commit -m 1111",
+    "ok": true,
+    "msg": "[test_branch2 feed2b1] 1111\n 1 file changed, 0 insertions(+), 0 deletions(-)\n create mode 100644 main_1"
+  },
+  {
+    "time": "2026-12-22 14:49:13",
+    "repo": "local_repo",
+    "cmd": "git push -u origin test_branch2",
+    "ok": true,
+    "msg": "To https://github.com/godbewithmest-pixel/remote_repo\n * [new branch]      test_branch2 -> test_branch2"
+  },
+  {
+    "time": "2026-12-22 14:50:30",
+    "repo": "local_repo",
+    "cmd": "git add -- main_11",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 14:50:30",
+    "repo": "local_repo",
+    "cmd": "git commit -m 2th",
+    "ok": true,
+    "msg": "[test_branch2 63dd189] 2th\n 1 file changed, 1 insertion(+)\n create mode 100644 main_11"
+  },
+  {
+    "time": "2026-12-22 14:50:31",
+    "repo": "local_repo",
+    "cmd": "git push -u origin test_branch2",
+    "ok": true,
+    "msg": "To https://github.com/godbewithmest-pixel/remote_repo\n   feed2b1..63dd189  test_branch2 -> test_branch2"
+  },
+  {
+    "time": "2026-12-22 14:52:25",
+    "repo": "local_repo",
+    "cmd": "git pull --no-rebase --no-edit origin test_branch2",
+    "ok": true,
+    "msg": "From https://github.com/godbewithmest-pixel/remote_repo\n * branch            test_branch2 -> FETCH_HEAD"
+  },
+  {
+    "time": "2026-12-22 14:58:13",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 14:58:32",
+    "repo": "local_repo",
+    "cmd": "git switch test_branch2",
+    "ok": true,
+    "msg": "Switched to branch 'test_branch2'"
+  },
+  {
+    "time": "2026-12-22 15:01:24",
+    "repo": "local_repo",
+    "cmd": "git add -- test/main_2",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 15:01:25",
+    "repo": "local_repo",
+    "cmd": "git commit -m test 풀터 brand",
+    "ok": true,
+    "msg": "[test_branch2 4dc3ac8] test 풀터 brand\n 1 file changed, 0 insertions(+), 0 deletions(-)\n create mode 100644 test/main_2"
+  },
+  {
+    "time": "2026-12-22 15:01:35",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 15:01:45",
+    "repo": "local_repo",
+    "cmd": "git switch test_branch2",
+    "ok": true,
+    "msg": "Switched to branch 'test_branch2'"
+  },
+  {
+    "time": "2026-12-22 15:04:42",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 15:04:57",
+    "repo": "local_repo",
+    "cmd": "git switch test_branch2",
+    "ok": true,
+    "msg": "Switched to branch 'test_branch2'"
+  },
+  {
+    "time": "2026-12-22 15:08:06",
+    "repo": "local_repo",
+    "cmd": "git push -u origin test_branch2",
+    "ok": true,
+    "msg": "To https://github.com/godbewithmest-pixel/remote_repo\n   a23a933..4dc3ac8  test_branch2 -> test_branch2"
+  },
+  {
+    "time": "2026-12-22 15:09:24",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 15:09:24",
+    "repo": "local_repo",
+    "cmd": "git merge --no-edit test_branch2",
+    "ok": true,
+    "msg": "Merge made by the 'ort' strategy.\n README.md   | 1 +\n main_1      | 0\n main_11     | 1 +\n test/main_2 | 0\n 4 files changed, 2 insertions(+)\n create mode 100644 README.md\n create mode 100644 main_1\n create mode 100644 main_11\n create mode 100644 test/main_2"
+  },
+  {
+    "time": "2026-12-22 15:22:23",
+    "repo": "local_repo",
+    "cmd": "git switch test_branch2",
+    "ok": true,
+    "msg": "Switched to branch 'test_branch2'"
+  },
+  {
+    "time": "2026-12-22 15:22:25",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 15:25:01",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "remote: \nremote: Create a pull request for 'main' on GitHub by visiting:        \nremote:      https://github.com/godbewithmest-pixel/remote_repo/pull/new/main        \nremote: \nTo https://github.com/godbewithmest-pixel/remote_repo\n * [new branch]      main -> main"
+  },
+  {
+    "time": "2026-12-22 15:33:13",
+    "repo": "local_repo",
+    "cmd": "git switch test_branch2",
+    "ok": true,
+    "msg": "Switched to branch 'test_branch2'"
+  },
+  {
+    "time": "2026-12-22 15:33:16",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 15:40:38",
+    "repo": "local_repo",
+    "cmd": "git pull --no-rebase --no-edit origin main",
+    "ok": true,
+    "msg": "From https://github.com/godbewithmest-pixel/remote_repo\n * branch            main       -> FETCH_HEAD"
+  },
+  {
+    "time": "2026-12-22 15:43:59",
+    "repo": "local_repo",
+    "cmd": "git pull --no-rebase --no-edit origin main",
+    "ok": true,
+    "msg": "From https://github.com/godbewithmest-pixel/remote_repo\n * branch            main       -> FETCH_HEAD"
+  },
+  {
+    "time": "2026-12-22 16:33:03",
+    "repo": "local_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:33:03",
+    "repo": "local_repo",
+    "cmd": "git commit -m 나는 수정",
+    "ok": true,
+    "msg": "[main 60b626b] 나는 수정\n 1 file changed, 1 insertion(+)"
+  },
+  {
+    "time": "2026-12-22 16:33:25",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "To https://github.com/godbewithmest-pixel/remote_repo\n   22e4507..60b626b  main -> main"
+  },
+  {
+    "time": "2026-12-22 16:38:59",
+    "repo": "local_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:38:59",
+    "repo": "local_repo",
+    "cmd": "git commit -m 드디어 긑나",
+    "ok": true,
+    "msg": "[main 702ae87] 드디어 긑나\n 1 file changed, 1 insertion(+)"
+  },
+  {
+    "time": "2026-12-22 16:39:10",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "To https://github.com/godbewithmest-pixel/remote_repo\n   60b626b..702ae87  main -> main"
+  },
+  {
+    "time": "2026-12-22 16:52:52",
+    "repo": "local_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:52:52",
+    "repo": "local_repo",
+    "cmd": "git commit -m 수정",
+    "ok": true,
+    "msg": "[main 9856abd] 수정\n 1 file changed, 20 insertions(+), 3 deletions(-)"
+  },
+  {
+    "time": "2026-12-22 16:52:59",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "To https://github.com/godbewithmest-pixel/remote_repo\n   702ae87..9856abd  main -> main"
+  },
+  {
+    "time": "2026-12-22 17:32:46",
+    "repo": "local_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:32:56",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "Everything up-to-date"
+  },
+  {
+    "time": "2026-12-22 17:39:15",
+    "repo": "local_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:39:15",
+    "repo": "local_repo",
+    "cmd": "git commit -m 지금",
+    "ok": true,
+    "msg": "[main f8b88d4] 지금\n 1 file changed, 3 insertions(+), 1 deletion(-)"
+  },
+  {
+    "time": "2026-12-22 17:39:20",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "To https://github.com/godbewithmest-pixel/remote_repo\n   9856abd..f8b88d4  main -> main"
+  },
+  {
+    "time": "2026-12-22 17:46:32",
+    "repo": "local_repo",
+    "cmd": "git pull --no-rebase --no-edit origin main",
+    "ok": true,
+    "msg": "From https://github.com/godbewithmest-pixel/remote_repo\n * branch            main       -> FETCH_HEAD"
+  },
+  {
+    "time": "2026-12-22 17:49:34",
+    "repo": "local_repo",
+    "cmd": "git switch test_branch2",
+    "ok": true,
+    "msg": "Switched to branch 'test_branch2'"
+  },
+  {
+    "time": "2026-12-22 17:49:39",
+    "repo": "local_repo",
+    "cmd": "git switch test_branch1",
+    "ok": true,
+    "msg": "Switched to branch 'test_branch1'"
+  },
+  {
+    "time": "2026-12-22 17:49:45",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 17:49:47",
+    "repo": "local_repo",
+    "cmd": "git switch test_branch2",
+    "ok": true,
+    "msg": "Switched to branch 'test_branch2'"
+  },
+  {
+    "time": "2026-12-22 17:49:52",
+    "repo": "local_repo",
+    "cmd": "git switch test_branch1",
+    "ok": true,
+    "msg": "Switched to branch 'test_branch1'"
+  },
+  {
+    "time": "2026-12-22 17:49:59",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 17:50:02",
+    "repo": "local_repo",
+    "cmd": "git switch test_branch2",
+    "ok": true,
+    "msg": "Switched to branch 'test_branch2'"
+  },
+  {
+    "time": "2026-12-22 17:50:05",
+    "repo": "local_repo",
+    "cmd": "git switch test_branch1",
+    "ok": true,
+    "msg": "Switched to branch 'test_branch1'"
+  },
+  {
+    "time": "2026-12-22 17:50:09",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 17:50:57",
+    "repo": "local_repo",
+    "cmd": "git switch test_branch2",
+    "ok": true,
+    "msg": "Switched to branch 'test_branch2'"
+  },
+  {
+    "time": "2026-12-22 17:51:05",
+    "repo": "local_repo",
+    "cmd": "git switch test_branch1",
+    "ok": true,
+    "msg": "Switched to branch 'test_branch1'"
+  },
+  {
+    "time": "2026-12-22 17:51:11",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 17:51:14",
+    "repo": "local_repo",
+    "cmd": "git switch test_branch2",
+    "ok": true,
+    "msg": "Switched to branch 'test_branch2'"
+  },
+  {
+    "time": "2026-12-22 17:51:26",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-23 15:50:19",
+    "repo": "git_agent_dir",
+    "cmd": "git ls-remote --heads https://github.com/godbewithmest-pixel/GitDropAgent",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 15:50:19",
+    "repo": "local_repo",
+    "cmd": "git init -b main",
+    "ok": true,
+    "msg": "Initialized empty Git repository in C:/IT/python_workspace/prj_agent_git/git_agent_dir/local_repo/.git/"
+  },
+  {
+    "time": "2026-12-23 15:50:19",
+    "repo": "local_repo",
+    "cmd": "git remote add origin https://github.com/godbewithmest-pixel/GitDropAgent",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 15:50:19",
+    "repo": "local_repo",
+    "cmd": "git config user.name godbewithmest-pixel",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 15:50:19",
+    "repo": "local_repo",
+    "cmd": "git config user.email 284497871+godbewithmest-pixel@users.noreply.github.com",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 15:50:43",
+    "repo": "local_repo",
+    "cmd": "git remote set-url origin https://github.com/godbewithmest-pixel/GitDropAgent",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 15:50:43",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 15:50:45",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": ""
+  }
+]
