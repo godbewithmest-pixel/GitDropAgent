@@ -1,6 +1,10 @@
 import os
 import pandas as pd
 
+ # 2. Kiểm tra các cột bắt buộc
+        missing_cols = [col for col in self.required_columns if col not in df.columns]
+        if missing_cols:
+            raise ValueError(f"Thiếu các cột bắt buộc: {missing_cols}")
 
 class ValidationCheck:
     def __init__(self, file_path, required_columns=None):
