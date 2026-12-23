@@ -1,6 +1,6 @@
 import time
 from datetime import datetime
- 나는 홍안입니다
+12233456
 
 class BatchScheduler:
     def __init__(self, job_name):
