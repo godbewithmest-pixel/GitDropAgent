@@ -1,6 +1,11 @@
 import os
 import pandas as pd
 
+def check_file_exists(self):
+        if not os.path.exists(self.file_path):
+            raise FileNotFoundError(f"Không tìm thấy tệp dữ liệu: {self.file_path}")
+        print(f"[OK] Tệp tồn tại: {self.file_path}")
+        return True
 
 class ValidationCheck:
     def __init__(self, file_path, required_columns=None):
